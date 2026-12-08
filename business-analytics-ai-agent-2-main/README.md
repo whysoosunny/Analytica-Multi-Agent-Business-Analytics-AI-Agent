@@ -15,13 +15,6 @@ An AI-powered business analytics application that allows users to upload CSV dat
 
 Built with LangGraph, LangChain, Google Gemini, FastAPI, and LangSmith.
 
-## Author
-
-**Nishank Kumar** — Full-stack developer building AI-powered analytics tools that turn raw data into actionable business insights.
-
-- GitHub: [@nishankkumar23](https://github.com/nishankkumar23)
-- Email: [nishank232006@gmail.com](mailto:nishank232006@gmail.com)
-
 ## Features
 
 - Autonomous multi-step analysis: dataset profiling → analysis planning →
